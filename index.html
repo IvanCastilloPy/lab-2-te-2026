@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="password.js" defer></script>
+    <title>Crear Contraseña</title>
+</head>
+
+<body>
+        <div class ="container">
+                    
+                <div class = "form">
+                    <h1>Generador de contraseñas</h1>
+
+                    <div class = "contrasenha">
+                        <input type="text" id="resultado" readonly></input>
+                    </div>
+                    <!--Hola-->
+                        <label for="longitud">Longitud
+                            <input type ="number" id="longitud"></input>
+                        </label>
+
+                    <div class="incluyeAlign">
+                        <label for="mayusculas">Se incluyen mayusculas</label>
+                        <input type="checkbox" id="mayusculas">
+                    </div>
+                    <!---->
+                    <div class = "incluyeAlign">
+                        <label for="minusculas">Se incluyen minúsculas</label>
+                        <input type="checkbox" id="minusculas">
+                    </div>
+                    <!---->
+                    <div class = "incluyeAlign">
+                        <label for="numeros">Se incluyen números</label>
+                        <input type="checkbox" id="numeros">
+                    </div>
+                    <!--Hola-->
+                    <div class = "incluyeAlign">
+                        <label for="caracteres">Se incluyen símbolos</label>
+                        <input type="checkbox" id="caracteresE">
+                    </div>
+
+                    <div class = "button">
+                        <button onclick="generarConstrasenha()"><h3>Generar Contraseña</h3></button>
+                    </div>
+
+                </div>
+                    
+            </div>
+        </div>
+</body>
+
+</html>
